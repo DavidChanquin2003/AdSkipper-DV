@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">AdSkipper DV</string>
+    <string name="accessibility_desc">Servicio para saltar anuncios de YouTube</string>
+</resources>
